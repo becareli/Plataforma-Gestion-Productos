@@ -1,0 +1,47 @@
+# Abre el archivo .gitignore
+code .gitignore
+```
+
+Copia y pega este contenido completo:
+```
+# Entorno virtual
+venv/
+env/
+ENV/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Variables de entorno
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Distribución / empaquetado
+dist/
+build/
+*.egg-info/
+
+# Archivos de scripts auxiliares
+verificar_usuarios.py
+verificar_productos.py
+limpiar_usuarios.py
